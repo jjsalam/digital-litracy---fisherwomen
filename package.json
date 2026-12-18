@@ -1,0 +1,25 @@
+{
+  "name": "sheconnects",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src tests",
+    "test": "node --test tests/module1.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "typescript": "5.9.3",
+    "vite": "8.0.13",
+    "playwright-core": "1.58.2",
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.67.0"
+  }
+}
