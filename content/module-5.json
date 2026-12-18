@@ -1,0 +1,177 @@
+{
+  "title": "YouTube & Facebook விளம்பரம்",
+  "lessons": [
+    {
+      "id": "P01",
+      "title": "பொருளின் கதையைச் சொல்வோம்",
+      "slides": "42–46",
+      "instruction": "பொருளைப் பற்றி உண்மையான சிறு விளம்பரக் கருத்தைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "உங்கள் பொருளை வாடிக்கையாளர் தெளிவாகப் பார்க்கப் படம் அல்லது சிறிய வீடியோ உதவும். என்ன பொருள், எப்படி தயாரிக்கிறீர்கள் என்று உண்மையாகச் சொல்லுங்கள். விற்பனை கண்டிப்பாக அதிகரிக்கும் என்று உறுதி சொல்ல முடியாது. இங்கே கருவாட்டுக்குப் பொருத்தமான கருத்தைத் தேர்ந்தெடுப்போம்.",
+      "activity": "Choose honest product story over unsupported health or sales promise, show a story preview.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P02",
+      "title": "Facebook Post தயாரிப்போம்",
+      "slides": "47–48",
+      "instruction": "பதிவில் படம், விலை, இடம், தொடர்பு வழி சேர்த்துப் பாருங்கள்.",
+      "transcript": "ஒரு விளம்பரப் பதிவில் பொருளின் படம், பெயர், விலை, வியாபார இடம், தொடர்பு வழி தெளிவாக இருக்கட்டும். தேவையில்லாத தனிப்பட்ட விவரங்களைச் சேர்க்க வேண்டாம். இங்கே கொடுக்கப்பட்ட விவரங்களைச் சேர்த்து ஒரு வரைவைக் காண்போம். இது உண்மையில் வெளியிடப்படாது.",
+      "activity": "Build a fictional post from preset fields, Preview then Save Draft, no real phone or publish.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P03",
+      "title": "தெளிவான பொருள் படம்",
+      "slides": "49–50",
+      "instruction": "வெளிச்சமும் பின்னணியும் சரியாக இருக்கும் மாதிரியை அமைத்துப் படத்தைப் பாருங்கள்.",
+      "transcript": "பொருள் தெளிவாகத் தெரிய நல்ல வெளிச்சம், சுத்தமான பின்னணி, ஒழுங்கான அமைப்பு உதவும். படம் எடுக்கும் முன் பொருளின் மீது கவனம் சரியாக இருக்கிறதா பாருங்கள். இங்கே கேமராவைத் திறக்காமல் படத்தின் வெளிச்சத்தையும் பின்னணியையும் மாற்றிப் பார்ப்போம்.",
+      "activity": "Toggle mock lighting and background and tap Focus; SVG product scene visibly changes, then save sample.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P04",
+      "title": "சிறு வீடியோவை ஒழுங்குபடுத்துவோம்",
+      "slides": "51–52",
+      "instruction": "தேவையற்ற தொடக்கத்தையும் முடிவையும் நீக்கி வீடியோவைச் சேமியுங்கள்.",
+      "transcript": "வீடியோவில் பொருள் தெளிவாகத் தெரியும் பகுதியை வைத்துக்கொள்ளுங்கள். குலுங்கும் தொடக்கமும் தேவையற்ற முடிவும் இருந்தால் வெட்டலாம். சிறிய தலைப்பு வேண்டுமென்றால் சேர்க்கலாம். இங்கே காட்சிகளைக் கொண்டு வெட்டும் முறையைப் பயிற்சி செய்வோம்.",
+      "activity": "Remove two unwanted storyboard segments, preview retained sample sequence and Save; no actual video upload or download.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P05",
+      "title": "YouTube Short வரைவு",
+      "slides": "53",
+      "instruction": "தெளிவான Title (தலைப்பு) மற்றும் தனிப்பட்ட Visibility (யார் பார்க்கலாம்) தேர்ந்தெடுத்து வரைவைக் காப்பாற்றுங்கள்.",
+      "transcript": "யூடியூபில் வீடியோ சேர்க்கும்போது அதன் பொருள் தெரியும் சிறிய தலைப்பு உதவும். யார் பார்க்கலாம் என்ற அமைப்பையும் பார்த்து முடிவு செய்யுங்கள். பயிற்சிக்கு தனிப்பட்ட தேர்வை வைத்துக்கொள்வோம். இங்கே வீடியோவும் தலைப்பும் மட்டும் இருக்கும். எதுவும் இணையத்தில் பதிவேற்றப்படாது.",
+      "activity": "Choose preset video and descriptive title, select Private visibility, review mock Upload screen and save simulated draft.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P06",
+      "title": "வாடிக்கையாளருக்குப் பதிலளிப்போம்",
+      "slides": "54",
+      "instruction": "விலையும் வழங்கும் விவரமும் உள்ள மரியாதையான பதிலைத் தேர்ந்தெடுத்து அனுப்புங்கள்.",
+      "transcript": "வாடிக்கையாளர் விலை கேட்டால் தெளிவாகப் பதில் சொல்லுங்கள். அளவு, விலை, வழங்கும் நாள் போன்றவை சரியாக இருக்கட்டும். தெரியாத விஷயத்தை ஊகித்துச் சொல்ல வேண்டாம். இங்கே கேள்விக்கு ஒரு பதிலைத் தேர்ந்தெடுத்து, அனுப்பும் முன் சரிபார்ப்போம்.",
+      "activity": "Choose complete polite reply, preview then Send in a mock comment thread.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "P07",
+      "title": "முதல் விளம்பரப் பயிற்சி",
+      "slides": "55",
+      "instruction": "படம், பதிவு, தலைப்பு, பதில் ஆகியவற்றை வரிசையாகத் தயாரித்து திட்டத்தைச் சேமியுங்கள்.",
+      "transcript": "இப்போது கற்றதைச் சேர்த்துப் பார்ப்போம். ஒரு தெளிவான படம், விலையுள்ள பதிவு, வீடியோவுக்கான தலைப்பு, வாடிக்கையாளருக்கான பதில் ஆகியவற்றைத் தயார் செய்யுங்கள். ஒவ்வொன்றையும் பார்த்த பிறகு பயிற்சித் திட்டத்தைச் சேமியுங்கள். உங்கள் வேலை இணையத்தில் வெளியிடப்படாது.",
+      "activity": "Four-stage campaign rehearsal with meaningful choices for photo, caption, video title and customer reply, then save reviewed practice plan.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "பொருள் விளம்பரத்தில் எப்படிச் சொல்ல வேண்டும்?",
+      "choices": [
+        {
+          "label": "உண்மையான பொருள் விவரத்தைத் தெளிவாக",
+          "correct": true,
+          "feedback": "வாடிக்கையாளர் நம்பிக்கைக்கு உண்மையான, தெளிவான பொருள் விவரம் உதவும்."
+        },
+        {
+          "label": "உறுதியில்லாத விற்பனை வாக்குறுதி",
+          "correct": false,
+          "feedback": "வாடிக்கையாளர் நம்பிக்கைக்கு உண்மையான, தெளிவான பொருள் விவரம் உதவும்."
+        },
+        {
+          "label": "எல்லா நோயும் குணமாகும் என்று",
+          "correct": false,
+          "feedback": "வாடிக்கையாளர் நம்பிக்கைக்கு உண்மையான, தெளிவான பொருள் விவரம் உதவும்."
+        }
+      ]
+    },
+    {
+      "prompt": "Facebook Post (பதிவு) வரைவில் எது பயன்படும்?",
+      "choices": [
+        {
+          "label": "படம் மட்டும்",
+          "correct": false,
+          "feedback": "பொருள் பற்றித் தெரிந்துகொண்டு தொடர்புகொள்ள தேவையான வியாபார விவரங்களை மட்டும் சேருங்கள்."
+        },
+        {
+          "label": "படம், பெயர், விலை, வியாபார இடம், தொடர்பு வழி",
+          "correct": true,
+          "feedback": "பொருள் பற்றித் தெரிந்துகொண்டு தொடர்புகொள்ள தேவையான வியாபார விவரங்களை மட்டும் சேருங்கள்."
+        },
+        {
+          "label": "தனிப்பட்ட அடையாள அட்டைப் படம்",
+          "correct": false,
+          "feedback": "பொருள் பற்றித் தெரிந்துகொண்டு தொடர்புகொள்ள தேவையான வியாபார விவரங்களை மட்டும் சேருங்கள்."
+        }
+      ]
+    },
+    {
+      "prompt": "தெளிவான பொருள் படம் எடுக்க எது உதவும்?",
+      "choices": [
+        {
+          "label": "இருண்ட வெளிச்சம்",
+          "correct": false,
+          "feedback": "நல்ல வெளிச்சமும் சுத்தமான பின்னணியும் பொருளைத் தெளிவாகக் காட்டும்."
+        },
+        {
+          "label": "குழப்பமான பின்னணி",
+          "correct": false,
+          "feedback": "நல்ல வெளிச்சமும் சுத்தமான பின்னணியும் பொருளைத் தெளிவாகக் காட்டும்."
+        },
+        {
+          "label": "நல்ல வெளிச்சமும் சுத்தமான பின்னணியும்",
+          "correct": true,
+          "feedback": "நல்ல வெளிச்சமும் சுத்தமான பின்னணியும் பொருளைத் தெளிவாகக் காட்டும்."
+        }
+      ]
+    },
+    {
+      "prompt": "வீடியோவில் குலுங்கும் தேவையற்ற தொடக்கம் இருந்தால்?",
+      "choices": [
+        {
+          "label": "Trim (வெட்டு) செய்து தேவையான பகுதியை வைப்பேன்",
+          "correct": true,
+          "feedback": "பொருள் தெளிவாகத் தெரியும் தேவையான பகுதியை மட்டும் வைத்துச் சேமிக்கலாம்."
+        },
+        {
+          "label": "கண்டிப்பாக எல்லாவற்றையும் வைப்பேன்",
+          "correct": false,
+          "feedback": "பொருள் தெளிவாகத் தெரியும் தேவையான பகுதியை மட்டும் வைத்துச் சேமிக்கலாம்."
+        },
+        {
+          "label": "விலையை மறைப்பேன்",
+          "correct": false,
+          "feedback": "பொருள் தெளிவாகத் தெரியும் தேவையான பகுதியை மட்டும் வைத்துச் சேமிக்கலாம்."
+        }
+      ]
+    },
+    {
+      "prompt": "YouTube பயிற்சியில் யார் பார்க்கலாம் என்ற அமைப்பு எது?",
+      "choices": [
+        {
+          "label": "Title (தலைப்பு)",
+          "correct": false,
+          "feedback": "Visibility (யார் பார்க்கலாம்) தேர்வைப் பார்த்து முடிவு செய்யுங்கள். பயிற்சியில் Private (தனிப்பட்டது) தேர்வாகும்."
+        },
+        {
+          "label": "Visibility (யார் பார்க்கலாம்)",
+          "correct": true,
+          "feedback": "Visibility (யார் பார்க்கலாம்) தேர்வைப் பார்த்து முடிவு செய்யுங்கள். பயிற்சியில் Private (தனிப்பட்டது) தேர்வாகும்."
+        },
+        {
+          "label": "Trim (வெட்டு)",
+          "correct": false,
+          "feedback": "Visibility (யார் பார்க்கலாம்) தேர்வைப் பார்த்து முடிவு செய்யுங்கள். பயிற்சியில் Private (தனிப்பட்டது) தேர்வாகும்."
+        }
+      ]
+    }
+  ]
+}

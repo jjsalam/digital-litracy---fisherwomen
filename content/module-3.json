@@ -1,0 +1,177 @@
+{
+  "title": "WhatsApp Business",
+  "lessons": [
+    {
+      "id": "B01",
+      "title": "வியாபாரத்துக்கு WhatsApp Business",
+      "slides": "19–21",
+      "instruction": "வாடிக்கையாளருக்கு பொருளின் விவரம் காட்டும் வசதியைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "வணக்கம்! வாடிக்கையாளர்களிடம் பேசவும் பொருளைக் காட்டவும் வாட்ஸ்அப் பிசினஸ் உதவும். குடும்பத்துடன் பேசுவது ஒரு வேலை. பொருளின் பெயர், விலை, படம் காட்டுவது இன்னொரு வேலை. உங்கள் கடையின் பொருட்களை ஒரே இடத்தில் காட்டும் வசதியை இங்கே தேர்ந்தெடுங்கள்.",
+      "activity": "Compare Chat, Catalogue and Calls, then reveal a fictional product card.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B02",
+      "title": "ஆப்பைச் சரிபார்ப்போம்",
+      "slides": "22",
+      "instruction": "ஆப் பெயரையும் வெளியிட்டவர் பெயரையும் ஒப்பிட்டு Install (நிறுவு) என்பதைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "புதிய ஆப்பை நிறுவும் முன் அதன் பெயரையும் வெளியிட்டவர் பெயரையும் பாருங்கள். தெரியாத செய்தியில் வந்த இணைப்பைப் பயன்படுத்த வேண்டாம். இங்கே ஆப் கடையில் சரியான அட்டையைத் தேர்ந்தெடுத்து, நிறுவும் முறையை மட்டும் பயிற்சி செய்வோம்.",
+      "activity": "Match fictional app/publisher cards, simulate Install and Open without onboarding or number entry.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B03",
+      "title": "Business Profile உருவாக்குவோம்",
+      "slides": "23",
+      "instruction": "பெயர், வியாபார விவரம், வேலை நேரம் சேர்த்து Save (சேமி) என்பதைத் தொடுங்கள்.",
+      "transcript": "உங்கள் வியாபார விவரத்தில் கடையின் பெயர், என்ன விற்கிறீர்கள், வேலை நேரம் ஆகியவை தெளிவாக இருக்கட்டும். பயிற்சிக்காகக் கொடுத்திருக்கும் விவரங்களைத் தேர்ந்தெடுங்கள். இங்கே உங்கள் உண்மையான பெயர், முகவரி, எண் எதையும் கொடுக்க வேண்டாம்.",
+      "activity": "Build and save a profile using three preset fields with visible preview.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B04",
+      "title": "Catalogue-ல் பொருள் சேர்ப்போம்",
+      "slides": "24",
+      "instruction": "படம், பெயர், விலை, விவரம் சேர்த்து பொருளைச் சேமியுங்கள்.",
+      "transcript": "பொருள் பட்டியலில் தெளிவான படம், பொருளின் பெயர், விலை, ஒரு சிறிய விவரம் இருக்க வேண்டும். விலை எந்த அளவுக்கானது என்பதையும் சொல்லுங்கள். இங்கே கருவாட்டுக்கான விவரங்களைச் சேர்த்து, சேமித்துப் பார்ப்போம்.",
+      "activity": "Add four preset item fields, check Save gating, view the resulting card.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B05",
+      "title": "Catalogue பகிர்ந்து பார்ப்போம்",
+      "slides": "25",
+      "instruction": "வாடிக்கையாளர் உரையாடலில் பொருளைத் தேர்ந்தெடுத்து Send (அனுப்பு) என்பதைத் தொடுங்கள்.",
+      "transcript": "வாடிக்கையாளர் பொருள் பற்றிக் கேட்டால் பட்டியலில் உள்ள பொருளைப் பகிரலாம். சரியான வாடிக்கையாளர் உரையாடலா என்று முதலில் பாருங்கள். பொருளையும் விலையையும் சரிபார்த்த பிறகு அனுப்புங்கள். இங்கே பயிற்சித் திரைக்குள் மட்டும் செய்தி தெரியும்.",
+      "activity": "Choose intended customer, select catalogue item, preview and send within mock chat.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B06",
+      "title": "Quick Replies பயன்படுத்துவோம்",
+      "slides": "26",
+      "instruction": "விலைப் பதிலைச் சேமித்து, /price தேர்வால் அதை உரையாடலில் சேர்த்து அனுப்புங்கள்.",
+      "transcript": "ஒரே விலையைப் பலமுறை எழுத வேண்டியிருந்தால், பதிலை முன்பே சேமிக்கலாம். ஒரு சிறிய குறுக்குச் சொல்லைத் தேர்ந்தெடுத்தால் அந்தப் பதில் கிடைக்கும். அனுப்பும் முன் விலை இன்னும் சரியாக இருக்கிறதா பாருங்கள். இங்கே விலைப் பதிலைச் சேமித்து, உரையாடலில் சேர்த்து அனுப்புவோம்.",
+      "activity": "Save a preset reply, select /price, insert preview, then explicitly Send. Never autosend.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "B07",
+      "title": "Labels மூலம் ஆர்டரை ஒழுங்குபடுத்துவோம்",
+      "slides": "27–28",
+      "instruction": "கொடுக்கப்பட்ட ஆர்டரின் நிலைக்கு ஏற்ற Label (குறிச்சொல்) தேர்ந்தெடுங்கள்.",
+      "transcript": "புதிய ஆர்டர், பணம் கிடைத்தது, பொருள் அனுப்பப்பட்டது என்று குறிச்சொற்கள் வைத்தால் வேலை எங்கே இருக்கிறது என்று தெரியும். உண்மையில் பணம் வந்ததா என்று பதிவைப் பார்த்த பிறகே பணம் கிடைத்தது என்று குறியிடுங்கள். இங்கே ஆர்டருக்கு சரியான குறிச்சொல்லைத் தேர்ந்தெடுத்து, நிலை மாறும்போது புதுப்பியுங்கள்.",
+      "activity": "Apply New Order then Paid after a fictional verified receipt, then Delivered after a delivery event.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "பொருளின் படம், பெயர், விலை காட்ட எது உதவும்?",
+      "choices": [
+        {
+          "label": "Calls (அழைப்புகள்)",
+          "correct": false,
+          "feedback": "Catalogue (பொருள் பட்டியல்) பகுதியில் பொருளின் விவரங்களை ஒன்றாகக் காட்டலாம்."
+        },
+        {
+          "label": "Catalogue (பொருள் பட்டியல்)",
+          "correct": true,
+          "feedback": "Catalogue (பொருள் பட்டியல்) பகுதியில் பொருளின் விவரங்களை ஒன்றாகக் காட்டலாம்."
+        },
+        {
+          "label": "Block (தடு)",
+          "correct": false,
+          "feedback": "Catalogue (பொருள் பட்டியல்) பகுதியில் பொருளின் விவரங்களை ஒன்றாகக் காட்டலாம்."
+        }
+      ]
+    },
+    {
+      "prompt": "Business Profile (வியாபார விவரம்) பகுதியில் எது பயன்படும்?",
+      "choices": [
+        {
+          "label": "வங்கி ரகசிய எண்",
+          "correct": false,
+          "feedback": "வாடிக்கையாளருக்கு வியாபாரப் பெயர், விற்கும் பொருள், வேலை நேரம் தெளிவாக இருக்க வேண்டும்."
+        },
+        {
+          "label": "வாடிக்கையாளரின் OTP",
+          "correct": false,
+          "feedback": "வாடிக்கையாளருக்கு வியாபாரப் பெயர், விற்கும் பொருள், வேலை நேரம் தெளிவாக இருக்க வேண்டும்."
+        },
+        {
+          "label": "வியாபாரப் பெயரும் வேலை நேரமும்",
+          "correct": true,
+          "feedback": "வாடிக்கையாளருக்கு வியாபாரப் பெயர், விற்கும் பொருள், வேலை நேரம் தெளிவாக இருக்க வேண்டும்."
+        }
+      ]
+    },
+    {
+      "prompt": "Catalogue பொருளைச் சேமிக்கும் முன் எதைச் சரிபார்ப்பீர்கள்?",
+      "choices": [
+        {
+          "label": "படம், பெயர், விலை, விவரம்",
+          "correct": true,
+          "feedback": "பொருள் பற்றி முடிவு செய்யப் படம், பெயர், அளவுடன் விலை, விவரம் உதவும்."
+        },
+        {
+          "label": "படம் மட்டும்",
+          "correct": false,
+          "feedback": "பொருள் பற்றி முடிவு செய்யப் படம், பெயர், அளவுடன் விலை, விவரம் உதவும்."
+        },
+        {
+          "label": "விலை இல்லாத நீண்ட செய்தி",
+          "correct": false,
+          "feedback": "பொருள் பற்றி முடிவு செய்யப் படம், பெயர், அளவுடன் விலை, விவரம் உதவும்."
+        }
+      ]
+    },
+    {
+      "prompt": "Quick Reply உரையாடலில் சேர்ந்த பிறகு என்ன செய்வீர்கள்?",
+      "choices": [
+        {
+          "label": "பார்க்காமல் அனுப்புவேன்",
+          "correct": false,
+          "feedback": "சேமித்த விலை பழையதாக இருக்கலாம். பதிலைப் பார்த்த பிறகே அனுப்புங்கள்."
+        },
+        {
+          "label": "தானாக அனுப்பிவிடும் என்று விடுவேன்",
+          "correct": false,
+          "feedback": "சேமித்த விலை பழையதாக இருக்கலாம். பதிலைப் பார்த்த பிறகே அனுப்புங்கள்."
+        },
+        {
+          "label": "விலையைச் சரிபார்த்து Send (அனுப்பு) செய்வேன்",
+          "correct": true,
+          "feedback": "சேமித்த விலை பழையதாக இருக்கலாம். பதிலைப் பார்த்த பிறகே அனுப்புங்கள்."
+        }
+      ]
+    },
+    {
+      "prompt": "பணம் வந்ததற்கான பதிவு சரியாக இருந்தால் எந்தக் குறிச்சொல் பொருந்தும்?",
+      "choices": [
+        {
+          "label": "New Order (புதிய ஆர்டர்)",
+          "correct": false,
+          "feedback": "பணம் வந்ததை உறுதிசெய்த பிறகே Paid (பணம் கிடைத்தது) என்று குறியிடுங்கள்."
+        },
+        {
+          "label": "Paid (பணம் கிடைத்தது)",
+          "correct": true,
+          "feedback": "பணம் வந்ததை உறுதிசெய்த பிறகே Paid (பணம் கிடைத்தது) என்று குறியிடுங்கள்."
+        },
+        {
+          "label": "Delivered (வழங்கப்பட்டது)",
+          "correct": false,
+          "feedback": "பணம் வந்ததை உறுதிசெய்த பிறகே Paid (பணம் கிடைத்தது) என்று குறியிடுங்கள்."
+        }
+      ]
+    }
+  ]
+}

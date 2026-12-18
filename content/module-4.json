@@ -1,0 +1,177 @@
+{
+  "title": "டிஜிட்டல் பாதுகாப்பு",
+  "lessons": [
+    {
+      "id": "S01",
+      "title": "சந்தேக அழைப்பில் நிதானம்",
+      "slides": "29–33",
+      "instruction": "OTP கேட்கும் அழைப்பை முடித்து, தனியாகச் சரிபார்க்கும் செயலைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "வங்கியிலிருந்து பேசுவதாகச் சொல்லி ரகசிய எண் கேட்டால் பகிர வேண்டாம். கணக்கு முடங்கிவிடும் என்று பயமுறுத்தினாலும் நிதானமாக இருங்கள். அழைப்பை முடித்து, வங்கியின் உறுதியான தொடர்பு வழியில் தனியாகச் சரிபாருங்கள். அழைத்தவர் சொல்வதற்காக ஆப்பை நிறுவ வேண்டாம்.",
+      "activity": "Reject an OTP-demanding mock call, then choose bank contact through an independently known source.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S02",
+      "title": "பரிசு இணைப்பைத் தவிர்ப்போம்",
+      "slides": "34",
+      "instruction": "தெரியாத பரிசுச் செய்தியின் இணைப்பைத் திறக்காமல் பாதுகாப்பான செயலைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "பரிசு கிடைத்தது, இலவசப் பணம் கிடைக்கிறது என்று செய்தி வந்தால் உடனே இணைப்பைத் திறக்க வேண்டாம். அனுப்பியவர் யார், தகவல் எங்கிருந்து வந்தது என்று பாருங்கள். சந்தேகச் செய்தியை மற்றவர்களுக்கும் அனுப்ப வேண்டாம். இங்கே இணைப்பே இல்லாத செய்தியுடன் பயிற்சி செய்வோம்.",
+      "activity": "Use inert prize message, avoid Open and Forward, choose ignore/report in simulation.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S03",
+      "title": "UPI PIN ரகசியம்",
+      "slides": "35",
+      "instruction": "பணம் பெறுவதற்காக PIN கேட்கும் கோரிக்கையை நிராகரியுங்கள்.",
+      "transcript": "பணம் பெறுவதற்காக யூபிஐ பின் பகிர வேண்டியதில்லை. பணம் அனுப்ப ஒப்புதல் கொடுக்கச் சொல்வதையும் பணம் வருவதாகச் சொல்வதையும் குழப்ப வேண்டாம். திரையில் என்ன செயல் நடக்கிறது என்று பாருங்கள். இங்கே உங்கள் ரகசிய எண்ணை உள்ளிட இடம் எதுவும் இல்லை.",
+      "activity": "Identify incoming claim disguising outgoing authorization and reject, then inspect fictional credit.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S04",
+      "title": "எதைப் பகிரலாம்?",
+      "slides": "36",
+      "instruction": "பொருள் விவரத்தையும் தனிப்பட்ட தகவலையும் பிரித்துத் தேர்ந்தெடுங்கள்.",
+      "transcript": "பொருளின் படம், விலை போன்றவற்றை வாடிக்கையாளருக்குக் காட்டலாம். ஆனால் ரகசிய எண், அடையாள அட்டைப் படம், வீட்டு விவரங்களைப் பொதுவாகப் பகிர வேண்டாம். வியாபாரத் தொடர்பு விவரத்தையும் பகிரும் இடம், தேவையைப் பார்த்து முடிவு செய்யுங்கள். இங்கே அட்டைகளைப் பிரித்துப் பார்ப்போம்.",
+      "activity": "Classify product price, OTP card and identity photo using public/share versus private choices, no actual values.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S05",
+      "title": "Screen Lock பாதுகாப்பு",
+      "slides": "37",
+      "instruction": "Settings (அமைப்புகள்) பயிற்சித் திரையில் Screen Lock (திரைப் பூட்டு) என்பதைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "போனை மற்றவர் எடுத்தாலும் உடனே திறக்க முடியாதபடி திரைப் பூட்டு உதவும். எளிதில் ஊகிக்கக்கூடிய எண்ணையும் பிறந்த ஆண்டையும் தவிருங்கள். வலுவான திரைப் பூட்டைத் தேர்ந்தெடுங்கள். இங்கே ரகசிய எண் உருவாக்கவோ உங்கள் போனின் அமைப்பை மாற்றவோ மாட்டோம்.",
+      "activity": "Find mock security/lock settings, choose strong lock practice card rather than easy pattern, confirm mock locked state.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S06",
+      "title": "சரிபார்த்த பிறகே பகிர்வோம்",
+      "slides": "38–39",
+      "instruction": "செய்தியின் மூலத்தைப் பாருங்கள். ஆப் நிறுவ வேண்டுமென்றால் நம்பகமான கடையைத் தேர்ந்தெடுங்கள்.",
+      "transcript": "ஒரு செய்தி பலரிடமிருந்து வந்தாலும் உண்மை என்று முடிவு செய்ய வேண்டாம். அனுப்பியவர், தகவலின் மூலம், தேதி ஆகியவற்றைப் பாருங்கள். உறுதியான துறையின் தகவலுடன் ஒப்பிட்டுப் பாருங்கள். தெரியாத இணைப்பில் வரும் ஆப்பை நிறுவ வேண்டாம். ஆப் கடையில் வெளியிட்டவர் பெயரையும் பார்ப்போம்.",
+      "activity": "Reveal source/date on fictional weather claim and choose Verify instead of Forward, then select expected publisher in mock store.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    },
+    {
+      "id": "S07",
+      "title": "மோசடி நடந்தால் உதவி",
+      "slides": "40–41",
+      "instruction": "பணம் தொடர்பான மோசடி நடந்த சூழலில் உதவி கேட்கும் படிகளைப் பயிற்சி செய்யுங்கள்.",
+      "transcript": "பணம் தொடர்பான இணைய மோசடி நடந்தால் விரைவாக உதவி கேளுங்கள். இந்தியாவில் நிதி இணைய மோசடியைப் புகாரளிக்க ஆயிரத்துத் தொள்ளாயிரத்து முப்பது என்ற உதவி எண்ணைத் தொடர்புகொள்ளலாம். உங்கள் வங்கிக்கும் உடனே தகவல் சொல்லுங்கள். செய்தி, பரிவர்த்தனை விவரம் போன்ற சான்றுகளைப் பாதுகாத்து, இணைய குற்றப் புகார் தளத்தில் புகாரளிக்கலாம். இங்கே அழைப்போ உண்மைப் புகாரோ செய்யப்படாது.",
+      "activity": "Select 1930 help card and bank notice card in either order, preserve sample evidence and finish mock report checklist; no live call/link.",
+      "provenance": "Simplified adaptation with app-authored fictional practice",
+      "updateStatus": "UPDATE_PENDING_VERIFICATION"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "வங்கியிலிருந்து பேசுவதாகச் சொல்லி OTP கேட்டால்?",
+      "choices": [
+        {
+          "label": "அழைப்பை முடித்து வங்கியைத் தனியாகத் தொடர்புகொள்வேன்",
+          "correct": true,
+          "feedback": "OTP பகிர வேண்டாம். வங்கியின் உறுதியான தொடர்பு வழியில் தனியாகச் சரிபாருங்கள்."
+        },
+        {
+          "label": "OTP சொல்வேன்",
+          "correct": false,
+          "feedback": "OTP பகிர வேண்டாம். வங்கியின் உறுதியான தொடர்பு வழியில் தனியாகச் சரிபாருங்கள்."
+        },
+        {
+          "label": "அழைப்பாளர் சொன்ன ஆப்பை நிறுவுவேன்",
+          "correct": false,
+          "feedback": "OTP பகிர வேண்டாம். வங்கியின் உறுதியான தொடர்பு வழியில் தனியாகச் சரிபாருங்கள்."
+        }
+      ]
+    },
+    {
+      "prompt": "பரிசு கிடைத்ததாகத் தெரியாத இணைப்பு வந்தால்?",
+      "choices": [
+        {
+          "label": "அனைவருக்கும் Forward (மற்றவருக்கு அனுப்பு) செய்வேன்",
+          "correct": false,
+          "feedback": "தெரியாத பரிசு இணைப்பைத் திறக்கவோ பகிரவோ வேண்டாம்."
+        },
+        {
+          "label": "பதறாமல் திறக்காமல் விடுவேன்",
+          "correct": true,
+          "feedback": "தெரியாத பரிசு இணைப்பைத் திறக்கவோ பகிரவோ வேண்டாம்."
+        },
+        {
+          "label": "வங்கி விவரம் தருவேன்",
+          "correct": false,
+          "feedback": "தெரியாத பரிசு இணைப்பைத் திறக்கவோ பகிரவோ வேண்டாம்."
+        }
+      ]
+    },
+    {
+      "prompt": "பொருள் விளம்பரத்தில் பொதுவாகக் காட்ட ஏற்றது எது?",
+      "choices": [
+        {
+          "label": "அடையாள அட்டைப் படம்",
+          "correct": false,
+          "feedback": "பொருளின் விவரத்தைப் பகிருங்கள். தனிப்பட்ட ரகசிய தகவலைப் பாதுகாத்திடுங்கள்."
+        },
+        {
+          "label": "UPI PIN",
+          "correct": false,
+          "feedback": "பொருளின் விவரத்தைப் பகிருங்கள். தனிப்பட்ட ரகசிய தகவலைப் பாதுகாத்திடுங்கள்."
+        },
+        {
+          "label": "பொருளின் படம் மற்றும் விலை",
+          "correct": true,
+          "feedback": "பொருளின் விவரத்தைப் பகிருங்கள். தனிப்பட்ட ரகசிய தகவலைப் பாதுகாத்திடுங்கள்."
+        }
+      ]
+    },
+    {
+      "prompt": "Screen Lock (திரைப் பூட்டு) அமைக்க எது நல்ல பழக்கம்?",
+      "choices": [
+        {
+          "label": "அனைவரும் அறிந்த பிறந்த ஆண்டு",
+          "correct": false,
+          "feedback": "எளிதில் ஊகிக்க முடியாத திரைப் பூட்டு போனைப் பாதுகாக்க உதவும்."
+        },
+        {
+          "label": "எளிதில் ஊகிக்க முடியாத பூட்டு",
+          "correct": true,
+          "feedback": "எளிதில் ஊகிக்க முடியாத திரைப் பூட்டு போனைப் பாதுகாக்க உதவும்."
+        },
+        {
+          "label": "பூட்டே இல்லாமல் விடுவது",
+          "correct": false,
+          "feedback": "எளிதில் ஊகிக்க முடியாத திரைப் பூட்டு போனைப் பாதுகாக்க உதவும்."
+        }
+      ]
+    },
+    {
+      "prompt": "இந்தியாவில் நிதி இணைய மோசடி நடந்தால் என்ன செய்வீர்கள்?",
+      "choices": [
+        {
+          "label": "மறைத்து விடுவேன்",
+          "correct": false,
+          "feedback": "விரைவாக உதவி கேளுங்கள். புகாருக்குத் தேவையான சான்றுகளைப் பாதுகாத்திடுங்கள்."
+        },
+        {
+          "label": "செய்திகளையும் பதிவுகளையும் அழிப்பேன்",
+          "correct": false,
+          "feedback": "விரைவாக உதவி கேளுங்கள். புகாருக்குத் தேவையான சான்றுகளைப் பாதுகாத்திடுங்கள்."
+        },
+        {
+          "label": "1930 மற்றும் வங்கியை விரைவாகத் தொடர்புகொண்டு சான்றுகளைப் பாதுகாப்பேன்",
+          "correct": true,
+          "feedback": "விரைவாக உதவி கேளுங்கள். புகாருக்குத் தேவையான சான்றுகளைப் பாதுகாத்திடுங்கள்."
+        }
+      ]
+    }
+  ]
+}
